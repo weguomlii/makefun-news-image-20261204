@@ -8,6 +8,14 @@ grader, so this program must not import it); this program uses no
 third-party library, no network and no randomness, so both grader runs write
 identical bytes. It also prints the gate's picture limits for its own file,
 so a local run shows a refusal before you submit (mirrors starter main.ts).
+
+Run it locally:
+
+    mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+
+It writes <out>/entry.png. If the picture is past a gate limit it prints
+the refusal to stderr but still copies the file -- the gate, not this
+program, decides whether the entry is refused.
 """
 
 import os
